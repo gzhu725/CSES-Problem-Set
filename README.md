@@ -1,1 +1,1 @@
-Attempting CSES Problems to help with CP and gaining proficiency wtih C++.
+Attempting CSES Problems to help with CP and gaining proficiency with C++.
